@@ -1,0 +1,1 @@
+<section class="hero"><span class="eyebrow">404 · Не найдено</span><h1>Такой страницы нет</h1><p>Маршрут <?= e($path ?? '') ?> отсутствует в таблице routes.csv.</p><div class="actions"><a class="button" href="/">На главную</a></div></section>

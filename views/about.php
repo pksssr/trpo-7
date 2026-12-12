@@ -1,0 +1,1 @@
+<section class="hero"><span class="eyebrow">О проекте</span><h1>Простая MVC-структура</h1><p>Router сопоставляет метод и путь, Controller подготавливает данные, View отвечает за HTML. Общая шапка и подвал находятся в layout.php.</p></section><section class="panel"><h2>Путь запроса</h2><pre>Браузер → public/index.php → Router → Controller → View → layout.php → HTML</pre></section>
